@@ -1,0 +1,11 @@
+{
+  "name": "MEW STORE INVENTORY SYSTEM",
+  "short_name": "MEW STORE",
+  "description": "MEW Store Inventory Management System",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f5f8",
+  "theme_color": "#123456"
+}
