@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#123456">
@@ -35,7 +35,8 @@
       border-radius: 8px;
     }
   </style>
-</head>
+<link rel="manifest" href="./manifest.json">
+  </head>
 <body>
   <header>
     <h2>MEW STORE INVENTORY SYSTEM</h2>
@@ -49,5 +50,14 @@
     allowfullscreen>
   </iframe>
 </main>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("MEW Store PWA ready"))
+      .catch(error => console.error("PWA error:", error));
+  });
+}
+</script>
 </body>
 </html>
