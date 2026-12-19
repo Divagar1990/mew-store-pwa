@@ -1,6 +1,6 @@
 {
-  "name": "MEW Store PWA",
-  "short_name": "MEW PWA",
+ "name": "MEW STORE",
+"short_name": "MEW STORE",
   "id": "/mew-store-pwa/",
   "description": "MEW Store Inventory Management System",
   "start_url": "./",
